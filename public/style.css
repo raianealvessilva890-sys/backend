@@ -1,0 +1,21 @@
+:root {
+    --primary-color: blue;
+    --primary-hocer: #A338ca;
+    --danger-color: rgb(255, 52, 38);
+    --danger-hiver: rgb(255, 107, 96);
+    --edit-color: rgb(255, 110, 7);
+    --edit-hover: rgb(249, 147, 84);
+    --bg-color: white;
+    --surface-color: #f5f5f5;
+    --text-main: #333;
+    --text-muted: #666;
+    --border-color: #ccc;
+    --radius: 12px;
+
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+   
